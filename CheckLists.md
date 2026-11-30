@@ -7,7 +7,7 @@
            </tr>
         <tr>
             <th align = "left">Windows 11 Microsoft Edge 158.0.4370.45 (Официальная сборка) (64-разрядная версия)</th>
-            <th align = "left">Windows 11 Windows MSIX packahe mozilla-MSIX-1.0 161.0 (64-разрядный</th>
+            <th align = "left">Windows 11 Windows MSIX package mozilla-MSIX-1.0 161.0 (64-разрядный</th>
             <th align = "left">Windows 11 Google Chrome для Windows 11 — 158.0.8127.88/.89.158.0.4370.45 (Официальная сборка) (64-разрядная версия)</th>
         </tr>
     </thead>
@@ -117,7 +117,7 @@
             <td>$\color{green}{\text{Passed}}$</td>
             <td>$\color{green}{\text{Passed}}$</td>
         </tr>
-            <td colspan="4" align = "center"><h2>CKECKOUT-STEP-ONE</h2></td>
+            <td colspan="4" align = "center"><h2>CHECKOUT-STEP-ONE</h2></td>
         </tr>
         <tr>
             <td>Кнопка Continue</td>
@@ -201,7 +201,4 @@
             <td>$\color{green}{\text{Passed}}$</td>
         </tr>
     </tbody>
-</table>
-        </tr>
-    </tfoot>
 </table>
