@@ -1,11 +1,12 @@
+$\color{red}{\text{Ошибка}}$
 <table  border="1">
     <thead>
         <tr>
             <th rowspan="2">
             <h2>Сайт https://www.saucedemo.com</h2></th>
-            <th ><h2>Тестировщик<br>Ге Александр     </h2> </th>
-            <th><h2>Тестировщик<br>Ге Александр      </h2> </th>
-            <th><h2>Тестировщик<br>Ге Александр      </h2> </th>
+            <th ><h2>Тестировщик<br>Ге Александр</h2> </th>
+            <th><h2>Тестировщик<br>Ге Александр</h2> </th>
+            <th><h2>Тестировщик<br>Ге Александр</h2> </th>
            </tr>
         <tr>
             <th align = "left">Windows 11 Microsoft Edge 158.0.4370.45 (Официальная сборка) (64-разрядная версия)</th>
@@ -19,7 +20,7 @@
         </tr>
         <tr>
             <td>Создание сессии</td>
-            <td>Passed</td>
+            <td>$\color{green}{\text{Успешно}}$</td>
             <td>Passed</td>
             <td>Passed</td>
         </tr>
