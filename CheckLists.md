@@ -117,6 +117,7 @@
             <td>$\color{green}{\text{Passed}}$</td>
             <td>$\color{green}{\text{Passed}}$</td>
         </tr>
+        <tr>
             <td colspan="4" align = "center"><h2>CHECKOUT-STEP-ONE</h2></td>
         </tr>
         <tr>
@@ -173,7 +174,7 @@
             <td>$\color{red}{\text{Failed}}$</td>
             <td>$\color{red}{\text{Failed}}$</td>
         </tr>
-    </tr>
+    <tr>
             <td colspan="4" align = "center"><h2>CHECKOUT-STEP-TWO</h2></td>
         </tr>
         <tr>
