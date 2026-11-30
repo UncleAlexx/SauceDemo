@@ -1,23 +1,215 @@
-<table>
+<table  border="1">
     <thead>
         <tr>
-            <th scope="col">
+            <th rowspan="2">
             <h2>Сайт https://www.saucedemo.com</h2></th>
-            <th scope="col">Тестировщик 1</th>
+            <th ><h2>Тестировщик<br>Ге Александр     </h2> </th>
+            <th><h2>Тестировщик<br>Ге Александр      </h2> </th>
+            <th><h2>Тестировщик<br>Ге Александр      </h2> </th>
+           </tr>
+        <tr>
+            <th align = "left">Windows 11 Microsoft Edge 158.0.4370.45 (Официальная сборка) (64-разрядная версия)</th>
+            <th align = "left">Windows 11 Windows MSIX packahe mozilla-MSIX-1.0 161.0 (64-разрядный</th>
+            <th align = "left">Windows 11 Google Chrome для Windows 11 — 158.0.8127.88/.89.158.0.4370.45 (Официальная сборка) (64-разрядная версия)</th>
         </tr>
     </thead>
     <tbody>
         <tr>
-            <td colspan="2"><h3>Алиса</h3></td>
+            <td colspan="4" align = "center"><h2>LOGIN</h2></td>
         </tr>
         <tr>
-            <td>Боб</td>
-            <td>25</td>
+            <td>Проверка</td>
+            <td>Passed</td>
+            <td>Passed</td>
+            <td>Passed</td>
+        </tr>
+        <tr>
+            <td>Проверка</td>
+            <td>Passed</td>
+            <td>Passed</td>
+            <td>Passed</td>
+        </tr>
+        <tr>
+            <td>Проверка</td>
+            <td>Passed</td>
+            <td>Passed</td>
+            <td>Passed</td>
+        </tr>
+        <tr>
+            <td>Проверка</td>
+            <td>Passed</td>
+            <td>Passed</td>
+            <td>Passed</td>
+        </tr>
+         <tr>
+            <td>Проверка</td>
+            <td>Passed</td>
+            <td>Passed</td>
+            <td>Passed</td>
+        </tr>
+         <tr>
+            <td colspan="4" align = "center"><h2>INVENTORY</h2></td>
+        </tr>
+        <tr>
+            <td>Проверка</td>
+            <td>Passed</td>
+            <td>Passed</td>
+            <td>Passed</td>
+        </tr>
+        <tr>
+            <td>Проверка</td>
+            <td>Passed</td>
+            <td>Passed</td>
+            <td>Passed</td>
+        </tr>
+        <tr>
+            <td>Проверка</td>
+            <td>Passed</td>
+            <td>Passed</td>
+            <td>Passed</td>
+        </tr>
+        <tr>
+            <td>Проверка</td>
+            <td>Passed</td>
+            <td>Passed</td>
+            <td>Passed</td>
+        </tr>
+         <tr>
+            <td>Проверка</td>
+            <td>Passed</td>
+            <td>Passed</td>
+            <td>Passed</td>
+        </tr>
+         <tr>
+            <td>Проверка</td>
+            <td>Passed</td>
+            <td>Passed</td>
+            <td>Passed</td>
+        </tr>
+         <tr>
+            <td>Проверка</td>
+            <td>Passed</td>
+            <td>Passed</td>
+            <td>Passed</td>
+        </tr>
+         <tr>
+            <td colspan="4" align = "center"><h2>CART</h2></td>
+        </tr>
+        <tr>
+            <td>Проверка</td>
+            <td>Passed</td>
+            <td>Passed</td>
+            <td>Passed</td>
+        </tr>
+        <tr>
+            <td>Проверка</td>
+            <td>Passed</td>
+            <td>Passed</td>
+            <td>Passed</td>
+        </tr>
+        <tr>
+            <td>Проверка</td>
+            <td>Passed</td>
+            <td>Passed</td>
+            <td>Passed</td>
+        </tr>
+        <tr>
+            <td>Проверка</td>
+            <td>Passed</td>
+            <td>Passed</td>
+            <td>Passed</td>
+        </tr>
+         <tr>
+            <td>Проверка</td>
+            <td>Passed</td>
+            <td>Passed</td>
+            <td>Passed</td>
+        </tr>
+         <tr>
+            <td>Проверка</td>
+            <td>Passed</td>
+            <td>Passed</td>
+            <td>Passed</td>
+        </tr>
+            <td colspan="4" align = "center"><h2>CKECKOUT-STEP-ONE</h2></td>
+        </tr>
+        <tr>
+            <td>Проверка</td>
+            <td>Passed</td>
+            <td>Passed</td>
+            <td>Passed</td>
+        </tr>
+        <tr>
+            <td>Проверка</td>
+            <td>Passed</td>
+            <td>Passed</td>
+            <td>Passed</td>
+        </tr>
+        <tr>
+            <td>Проверка</td>
+            <td>Passed</td>
+            <td>Passed</td>
+            <td>Passed</td>
+        </tr>
+        <tr>
+            <td>Проверка</td>
+            <td>Passed</td>
+            <td>Passed</td>
+            <td>Passed</td>
+        </tr>
+         <tr>
+            <td>Проверка</td>
+            <td>Passed</td>
+            <td>Passed</td>
+            <td>Passed</td>
+        </tr>
+         <tr>
+            <td>Проверка</td>
+            <td>Passed</td>
+            <td>Passed</td>
+            <td>Passed</td>
+        </tr>
+         <tr>
+            <td>Проверка</td>
+            <td>Passed</td>
+            <td>Passed</td>
+            <td>Passed</td>
+        </tr>
+         <tr>
+            <td>Проверка</td>
+            <td>Passed</td>
+            <td>Passed</td>
+            <td>Passed</td>
+        </tr>
+    </tr>
+            <td colspan="4" align = "center"><h2>CHECKOUT-STEP-TWO</h2></td>
+        </tr>
+        <tr>
+            <td>Проверка</td>
+            <td>Passed</td>
+            <td>Passed</td>
+            <td>Passed</td>
+        </tr>
+        <tr>
+            <td>Проверка</td>
+            <td>Passed</td>
+            <td>Passed</td>
+            <td>Passed</td>
+        </tr>
+        <tr>
+            <td>Проверка</td>
+            <td>Passed</td>
+            <td>Passed</td>
+            <td>Passed</td>
+        </tr>
+        <tr>
+            <td>Проверка</td>
+            <td>Passed</td>
+            <td>Passed</td>
+            <td>Passed</td>
         </tr>
     </tbody>
-    <tfoot>
-        <tr>
-            <td colspan="2">Всего: 2</td>
+</table>
         </tr>
     </tfoot>
 </table>
