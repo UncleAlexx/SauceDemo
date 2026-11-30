@@ -18,31 +18,31 @@
             <td colspan="4" align = "center"><h2>LOGIN</h2></td>
         </tr>
         <tr>
-            <td>Проверка</td>
+            <td>Создание сессии</td>
             <td>Passed</td>
             <td>Passed</td>
             <td>Passed</td>
         </tr>
         <tr>
-            <td>Проверка</td>
+            <td>Успешная авторизация</td>
             <td>Passed</td>
             <td>Passed</td>
             <td>Passed</td>
         </tr>
         <tr>
-            <td>Проверка</td>
+            <td>Несуществующий пользователь</td>
             <td>Passed</td>
             <td>Passed</td>
             <td>Passed</td>
         </tr>
         <tr>
-            <td>Проверка</td>
+            <td>Неверный пароль</td>
             <td>Passed</td>
             <td>Passed</td>
             <td>Passed</td>
         </tr>
          <tr>
-            <td>Проверка</td>
+            <td>Заблокированный пользователь</td>
             <td>Passed</td>
             <td>Passed</td>
             <td>Passed</td>
