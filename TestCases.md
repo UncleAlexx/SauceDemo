@@ -606,7 +606,7 @@
 4.1. Отображение ошибки
 4.2. Текст ошибки - Epic sadface: Sorry, this user has been locked out.
 
-# CheckoutStepOne2
+# CheckoutStepOne3
 ## Имя теста: Поле First Name должно быть обязательным
 ## Приоритет: Низкий
 ### Модуль: Checkout-step-one
@@ -629,7 +629,7 @@
 7.1. Отображение ошибки
 7.2. Текст ошибки - Error: First Name is required
 
-# CheckoutStepOne3
+# CheckoutStepOne4
 ## Имя теста: Поле Last Name должно быть обязательным
 ## Приоритет: Низкий
 ### Модуль: Checkout-step-one
@@ -653,7 +653,7 @@
 8.1. Отображение ошибки
 8.2. Текст ошибки - Error: Second Name is required
 
-# CheckoutStepOne4
+# CheckoutStepOne5
 ## Имя теста: Поле Zip/Postal Code должно быть обязательным
 ## Приоритет: Низкий
 ### Модуль: Checkout-step-one
@@ -678,7 +678,7 @@
 9.1. Отображение ошибки
 9.2. Текст ошибки - Error: Postal Code is required
 
-# CheckoutStepOne5
+# CheckoutStepOne6
 ## Имя теста: Поведение при вводе почтового кода длиной больше требуемой и нажатия кнопки Continue
 ## Приоритет: Низкий
 ### Модуль: Checkout-step-one
@@ -704,7 +704,7 @@
 10.1. Отображение ошибки
 10.2. Текст ошибки - Error: Postal Code should be 6 characters
 
-# CheckoutStepOne6
+# CheckoutStepOne7
 ## Имя теста:  Поведение при вводе почтового кода длиной меньше требуемой и нажатия кнопки Continue
 ## Приоритет: Низкий
 ### Модуль: Checkout-step-one
@@ -730,7 +730,7 @@
 10.1. Отображение ошибки
 10.2. Текст ошибки - Error: Postal Code length should be 6
 
-# CheckoutStepOne7
+# CheckoutStepOne8
 ## Имя теста: Ввод буквы в поле почтового кода
 ## Приоритет: Низкий
 ### Модуль: Checkout-step-one
@@ -756,7 +756,7 @@
 10.1. Отображение ошибки
 10.2. Текст ошибки - Error: Postal Code should contain digits only
 
-# CheckoutStepOne8
+# CheckoutStepOne9
 ## Имя теста: Ввод спецсимвола в поле почтового кода
 ## Приоритет: Низкий
 ### Модуль: Checkout-step-one
